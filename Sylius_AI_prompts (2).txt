@@ -1,0 +1,299 @@
+=== Row 1 (commit 4b94f51140) ===
+Old criterion: When I want to change password And I specify email as "sylius_change_password@example.com" And I specify my new password as "newp@ssw0rd" Then I should be able to log in as "sylius_change_password@example.com" authenticated by "newp@ssw0rd" password
+New criterion: When I want to change password And I specify email as "sylius_change_password@example.com" And I specify my new password as "newp@ssw0rd" And I run command Then I should be informed that password has been changed successfully And I should be able to log in as "sylius_change_password@example.com" authenticated by "newp@ssw0rd" password
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 2 (commit 7b65738111) ===
+Old criterion: When I want to modify the "Go" product variant And I set its "Color" option to "Green" And I change its "Size" option to "L" And I save my changes Then I should be notified that it has been successfully edited And the variant "Go" should have "Color" option as "Green" And the variant "Go" should have "Size" option as "L"
+New criterion: When I want to modify the "Go" product variant And I change its "Size" option to "L" And I save my changes Then I should be notified that it has been successfully edited And the variant "Go" should have "Size" option as "L"
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 3 (commit 1199cef9dd) ===
+Old criterion: Given it is "last day of December last year" now And 2 new customers have fulfilled 2 orders placed for total of "$1,000.00" And it is "first day of January this year" now And 3 new customers have fulfilled 4 orders placed for total of "$2,000.21" And it is "first day of February this year" now And 2 more new customers have paid 2 orders placed for total of "$5,000.37" When I view statistics Then I should see 5 new customers And I should see 6 new orders And there should be total sales of "$7,000.58" And the average order value should be "$1,166.76"
+New criterion: Given it is "last day of December last year" now And 2 new customers have fulfilled 2 orders placed for total of "$1,000.00" And it is "first day of January this year" now And 3 new customers have fulfilled 4 orders placed for total of "$2,000.21" And it is "first day of February this year" now And 2 more new customers have paid 2 orders placed for total of "$5,000.37" When I view statistics Then I should see 5 new customers And I should see 6 paid orders And there should be total sales of "$7,000.58" And the average order value should be "$1,166.76"
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 4 (commit 1199cef9dd) ===
+Old criterion: Given it is "first day of January last year" now And 3 new customers have fulfilled 2 orders placed for total of "$2,000.00" And it is "first day of February this year" now And 4 more new customers have paid 5 orders placed for total of "$5,000.37" And 2 more new customers have paid 2 orders placed for total of "$5,000.37" When I view statistics for "United States" channel and previous year split by month Then I should see 3 new customers And I should see 2 new orders And there should be total sales of "$2,000.00" And the average order value should be "$1,000.00"
+New criterion: Given it is "first day of January last year" now And 3 new customers have fulfilled 2 orders placed for total of "$2,000.00" And it is "first day of February this year" now And 4 more new customers have paid 5 orders placed for total of "$5,000.37" And 2 more new customers have paid 2 orders placed for total of "$5,000.37" When I view statistics for "United States" channel and previous year split by month Then I should see 3 new customers And I should see 2 paid orders And there should be total sales of "$2,000.00" And the average order value should be "$1,000.00"
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 5 (commit a917e4456c) ===
+Old criterion: Given this customer placed another order "#00000023" And the customer bought a single "Angel T-Shirt" And the customer "Lucifer Morningstar" addressed it to "Seaside Fwy", "90802" "Los Angeles" in the "United States" with identical billing address And the customer chose "Free" shipping method with "Cash on Delivery" payment When I view the summary of the order "#00000023" Then I should not be able to resend the shipment confirmation email And an email with the shipment's confirmation of the order "#00000023" should not be sent to "lucy@teamlucifer.com"
+New criterion: Given this customer placed another order "#00000023" And the customer bought a single "Angel T-Shirt" And the customer "Lucifer Morningstar" addressed it to "Seaside Fwy", "90802" "Los Angeles" in the "United States" with identical billing address And the customer chose "Free" shipping method with "Cash on Delivery" payment When I view the summary of the order "#00000023" Then I should not be able to resend the shipment confirmation email
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 6 (commit e6dff966ce) ===
+Old criterion: When I want to modify a catalog promotion "Christmas sale" And I edit it to have empty amount of percentage discount And I save my changes Then I should be notified that a discount amount should be a number and cannot be empty
+New criterion: When I want to modify a catalog promotion "Christmas sale" And I edit it to have empty amount of percentage discount And I save my changes Then I should be notified that the percentage amount should be a number and cannot be empty
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 7 (commit e6dff966ce) ===
+Old criterion: Given there is a catalog promotion "Winter sale" that reduces price by fixed "$10.00" in the "United States" channel and applies on "T-Shirt" product When I want to modify a catalog promotion "Christmas sale" And I edit it to have empty amount of percentage discount And I save my changes Then I should be notified that a discount amount should be a number and cannot be empty
+New criterion: Given there is a catalog promotion "Winter sale" that reduces price by fixed "$10.00" in the "United States" channel and applies on "T-Shirt" product When I want to modify a catalog promotion "Christmas sale" And I edit it to have empty amount of percentage discount And I save my changes Then I should be notified that the percentage amount should be a number and cannot be empty
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 8 (commit 1267a45eeb) ===
+Old criterion: Given I am a logged in customer When I want to review product "Necronomicon" And I leave a comment "Great book for every advanced sorcerer.", titled "Scary but astonishing" And I rate it with 5 points And I add it Then I should be notified that my review is waiting for the acceptation
+New criterion: Given I am a logged in customer When I want to review product "Necronomicon" And I leave a comment "Great book for every advanced sorcerer.", titled "Scary but astonishing" And I rate it with 5 points And I add it Then I should be notified that my review is waiting for the acceptation And the "Scary but astonishing" product review of "Necronomicon" product should not be visible for customers
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 9 (commit 1267a45eeb) ===
+Old criterion: When I want to review product "Necronomicon" And I leave a comment "I'm never gonna read this terrible book again.", titled "Never again" as "castiel@heaven.com" And I rate it with 1 point And I add it Then I should be notified that my review is waiting for the acceptation
+New criterion: When I want to review product "Necronomicon" And I leave a comment "I'm never gonna read this terrible book again.", titled "Never again" as "castiel@heaven.com" And I rate it with 1 point And I add it Then I should be notified that my review is waiting for the acceptation And the "Never again" product review of "Necronomicon" product should not be visible for customers
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 10 (commit b8e4a5c1d5) ===
+Old criterion: When I want to create a new zone consisting of zone And I name it "America" And I specify its code as "AM" And I add a zone "North America" And I add it Then I should be notified that it has been successfully created And the zone named "America" with the "North America" zone member should appear in the registry
+New criterion: Given I want to create a new zone consisting of zone And I name it "America" And I specify its code as "AM" When I specify its zone member code as 256 characters long string And I add it Then I should be notified that the zone member code is too long
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 11 (commit 5d4c6070cb) ===
+Old criterion: When I want to create a new variant of this product And I specify its code as "VODKA_WYBOROWA_PREMIUM" And I set its price to "$100.00" for "United States" channel And I set its "Taste" option to "Orange" And I add it Then I should be notified that it has been successfully created And the "VODKA_WYBOROWA_PREMIUM" variant of the "Wyborowa Vodka" product should appear in the store And the variant with code "VODKA_WYBOROWA_PREMIUM" should be priced at "$100.00" for channel "United States"
+New criterion: When I want to create a new variant of this product And I specify its code as "VODKA_WYBOROWA_PREMIUM" And I set its price to "$100.00" for "United States" channel And I set its "Taste" option to "Orange" And I add it Then I should be notified that it has been successfully created And the "VODKA_WYBOROWA_PREMIUM" variant of the "Wyborowa Vodka" product should appear in the store
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 12 (commit 5d4c6070cb) ===
+Old criterion: Given the store is also available in "Polish (Poland)" When I want to create a new variant of this product And I specify its code as "VODKA_WYBOROWA_PREMIUM" And I name it "Vodka Wyborowa Premium" in "English (United States)" And I name it "Wódka Wyborowa Premium" in "Polish (Poland)" And I set its price to "$100.00" for "United States" channel And I set its "Taste" option to "Orange" And I add it Then I should be notified that it has been successfully created And the "VODKA_WYBOROWA_PREMIUM" variant of the "Wyborowa Vodka" product should appear in the store And the variant with code "VODKA_WYBOROWA_PREMIUM" should be priced at "$100.00" for channel "United States" And the variant with code "VODKA_WYBOROWA_PREMIUM" should be named "Vodka Wyborowa Premium" in "English (United States)" locale And the variant with code "VODKA_WYBOROWA_PREMIUM" should be named "Wódka Wyborowa Premium" in "Polish (Poland)" locale
+New criterion: Given the store is also available in "Polish (Poland)" When I want to create a new variant of this product And I specify its code as "VODKA_WYBOROWA_PREMIUM" And I name it "Vodka Wyborowa Premium" in "English (United States)" And I name it "Wódka Wyborowa Premium" in "Polish (Poland)" And I set its price to "$100.00" for "United States" channel And I set its "Taste" option to "Orange" And I add it Then I should be notified that it has been successfully created And the "VODKA_WYBOROWA_PREMIUM" variant of the "Wyborowa Vodka" product should appear in the store
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 13 (commit e803c6f7cc) ===
+Old criterion: When I want to create a new promotion And I specify its code as "20_for_all_products" And I name it "Item fixed discount for all products!" And I add the "Item fixed discount" action configured with amount of "$10.00" for "United States" channel And it is also configured with amount of "£16.00" for "Web-GB" channel And I add it Then I should be notified that it has been successfully created And the "Item fixed discount for all products!" promotion should appear in the registry
+New criterion: When I want to create a new promotion And I specify its code as "20_for_all_products" And I name it "Item fixed discount for all products!" And I add the "Item fixed discount" action configured with amount of "$10.00" for "United States" channel And it is also configured with amount of "£16.00" for "Web-GB" channel And I add it Then the "Item fixed discount for all products!" promotion should be successfully created
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 14 (commit e803c6f7cc) ===
+Old criterion: When I want to create a new promotion And I specify its code as "10_for_all_products_over_10" And I name it "$10 discount for all products over $10!" And I add the "Item fixed discount" action configured with amount of "$10.00" for "United States" channel And I specify that on "United States" channel this action should be applied to items with price greater than "$10.00" And I add it Then I should be notified that it has been successfully created And the "$10 discount for all products over $10!" promotion should appear in the registry
+New criterion: When I want to create a new promotion And I specify its code as "10_for_all_products_over_10" And I name it "$10 discount for all products over $10!" And I add the "Item fixed discount" action configured with amount of "$10.00" for "United States" channel And I specify that on "United States" channel this action should be applied to items with price greater than "$10.00" And I add it Then the "$10 discount for all products over $10!" promotion should be successfully created
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 15 (commit e964f5cfe0) ===
+Old criterion: When I want to create a new promotion And I specify its code as "10_for_all_products_over_10" And I name it "$10 discount for (almost) all products!" And I add the "Item percentage discount" action configured with a percentage value of "10%" for "United States" channel And I specify that on "United States" channel this action should be applied to items with price between "$10.00" and "$100.00" And I add it Then I should be notified that it has been successfully created And the "$10 discount for (almost) all products!" promotion should appear in the registry
+New criterion: When I want to create a new promotion And I specify its code as "10_for_all_products_over_10" And I name it "$10 discount for (almost) all products!" And I add the "Item percentage discount" action configured with a percentage value of "10%" for "United States" channel And I specify that on "United States" channel this action should be applied to items with price between "$10.00" and "$100.00" And I add it Then I should be notified that it has been successfully created Then the "$10 discount for (almost) all products!" promotion should be successfully created And the "$10 discount for (almost) all products!" promotion should appear in the registry
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 16 (commit e964f5cfe0) ===
+Old criterion: When I want to create a new promotion And I specify its code as "HOLIDAY_SALE" And I name it "Holiday sale" And I add the "Has at least one from taxons" rule configured with "T-Shirts" taxon and "Mugs" taxon And I add it Then I should be notified that it has been successfully created And the "Holiday sale" promotion should appear in the registry
+New criterion: When I want to create a new promotion And I specify its code as "HOLIDAY_SALE" And I name it "Holiday sale" And I add the "Has at least one from taxons" rule configured with "T-Shirts" taxon and "Mugs" taxon And I add it Then the "Holiday sale" promotion should be successfully created And the "Holiday sale" promotion should appear in the registry
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 17 (commit 79e6409d23) ===
+Old criterion: When I want to review product "Necronomicon" And I leave a comment "This book made me sad, but plot was fine.", titled "Not good, not bad" as "example@example.com" And I rate it with 6 points And I try to add it Then I should be notified that rate must be an integer in the range 1-5
+New criterion: When I want to review product "Necronomicon" And I leave a comment "This book made me sad, but plot was fine.", titled "Not good, not bad" as "example@example.com" And I rate it with 6 points And I try to add it Then I should be notified that rating must be between 1 and 5
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 18 (commit 1c753292d9) ===
+Old criterion: When I want to create a new promotion And I specify its code as "10_for_all_products_over_10" And I name it "$10 discount for (almost) all products!" And I add the "Item percentage discount" action configured with a percentage value of "10%" for "United States" channel And I specify that on "United States" channel this action should be applied to items with price between "$10.00" and "$100.00" And I add it Then I should be notified that it has been successfully created Then the "$10 discount for (almost) all products!" promotion should be successfully created And the "$10 discount for (almost) all products!" promotion should appear in the registry
+New criterion: When I want to create a new promotion And I specify its code as "10_for_all_products_over_10" And I name it "$10 discount for (almost) all products!" And I add the "Item percentage discount" action configured with a percentage value of "10%" for "United States" channel And I specify that on "United States" channel this action should be applied to items with price between "$10.00" and "$100.00" And I add it Then the "$10 discount for (almost) all products!" promotion should be successfully created And the "$10 discount for (almost) all products!" promotion should appear in the registry
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 19 (commit dc5efc0750) ===
+Old criterion: Given the store has a zone "European Union" with code "EU" When I want to modify the zone named "European Union" Then I can not add a zone "European Union"
+New criterion: Given the store has a zone "European Union" with code "EU" When I want to modify the zone named "European Union" Then I should not be able to add the "European Union" zone as a member
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 20 (commit 75039247e8) ===
+Old criterion: When I try to delete the zone named "South America" Then I should be notified that the zone is in use and cannot be deleted And I should still see the zone named "South America" in the list
+New criterion: When I try to delete the zone named "South America" Then I should be notified that this zone cannot be deleted And I should still see the zone named "South America" in the list
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 21 (commit b93b582710) ===
+Old criterion: Given the store has 123 product association type When I want to create a new simple product And I specify its code as "lg_g3" And I name it "LG G3" in "English (United States)" And I set its price to "$400.00" for "United States" channel And I associate as 123 the "LG headphones" and "LG earphones" products And I add it Then I should be notified that it has been successfully created And this product should have an association 123 with products "LG headphones" and "LG earphones" And the product "LG G3" should appear in the store
+New criterion: Given the store has 123 product association type When I want to create a new simple product And I specify its code as "lg_g3" And I name it "LG G3" in "English (United States)" And I set its price to "$400.00" for "United States" channel And I associate as 123 the "LG headphones" and "LG earphones" products And I add it Then I should be notified that it has been successfully created And this product should have an association "123" with products "LG headphones" and "LG earphones" And the product "LG G3" should appear in the store
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 22 (commit 94ea0fb544) ===
+Old criterion: When I want to modify the "Dice Brewing" product And I rename it to "7 Wonders" in "English (United States)" And I save my changes Then I should be notified that it has been successfully edited And this product name should be "7 Wonders"
+New criterion: When I want to modify the "Dice Brewing" product And I rename it to "7 Wonders" in "English (United States)" And I save my changes Then I should be notified that it has been successfully edited And this product name should be "7 Wonders" in "English (United States)"
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 23 (commit 94ea0fb544) ===
+Old criterion: Given the store has a "Wyborowa Vodka" configurable product When I want to modify this product And I rename it to "Sobieski Vodka" in "English (United States)" And I save my changes Then I should be notified that it has been successfully edited And this product name should be "Sobieski Vodka"
+New criterion: Given the store has a "Wyborowa Vodka" configurable product When I want to modify this product And I rename it to "Sobieski Vodka" in "English (United States)" And I save my changes Then I should be notified that it has been successfully edited And this product name should be "Sobieski Vodka" in "English (United States)"
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 24 (commit 1c56710542) ===
+Old criterion: When I want to modify the "Dice Brewing" product And I rename it to "7 Wonders" in "English (United States)" And I save my changes Then I should be notified that it has been successfully edited And this product name should be "7 Wonders" in "English (United States)"
+New criterion: When I want to modify the "Dice Brewing" product And I rename it to "7 Wonders" in "English (United States)" locale And I save my changes Then I should be notified that it has been successfully edited And this product name should be "7 Wonders" in "English (United States)" locale
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 25 (commit 1c56710542) ===
+Old criterion: Given the store has a "Wyborowa Vodka" configurable product When I want to modify this product And I rename it to "Sobieski Vodka" in "English (United States)" And I save my changes Then I should be notified that it has been successfully edited And this product name should be "Sobieski Vodka" in "English (United States)"
+New criterion: Given the store has a "Wyborowa Vodka" configurable product When I want to modify this product And I rename it to "Sobieski Vodka" in "English (United States)" locale And I save my changes Then I should be notified that it has been successfully edited And this product name should be "Sobieski Vodka" in "English (United States)" locale
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 26 (commit ba2f065755) ===
+Old criterion: When I want to create a new simple product Then I should be able to name it "No XSS" in "English (United States)"
+New criterion: When I want to create a new simple product Then I should be able to name it "No XSS" in "English (United States)" locale
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 27 (commit c3b1e43c67) ===
+Old criterion: When I view the first shipment of the order "#00000001" Then I should see 2 "Apple" units in the list And I should see 3 "Banana" units in the list
+New criterion: When I view the first shipment of the order "#00000001" Then I should see the shipment state as "Ready" And I should see 2 "Apple" units in the list And I should see 3 "Banana" units in the list
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 28 (commit e954c1fb0b) ===
+Old criterion: When I want to see all taxons in store And I move down "T-Shirts" taxon And I move down "Belts" taxon And I move up "Wallets" taxon Then I should see 4 taxons on the list And they should have order like "Watches", "Wallets", "T-Shirts" and "Belts"
+New criterion: When I want to see all taxons in store And I move down "T-Shirts" taxon And I move down "Belts" taxon And I move up "Wallets" taxon Then I should see 4 taxons on the list And the order of taxons should be "Watches", "Wallets", "T-Shirts" and "Belts"
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 29 (commit 109e9a3125) ===
+Old criterion: Given there is a promotion "Christmas sale" with "Total price of items from taxon" rule configured with "Mugs" taxon and $100 amount for "United States" channel When I try to delete taxon named "Mugs" Then I should be notified that this taxon could not be deleted as it is in use by a promotion rule And this taxon should still exist
+New criterion: Given there is a promotion "Christmas sale" with "Total price of items from taxon" rule configured with "Mugs" taxon and $100 amount for "United States" channel When I try to delete taxon named "Mugs" Then I should be notified that this taxon could not be deleted as it is in use by a promotion rule And the "Mugs" taxon should still exist
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
+
+=== Row 30 (commit 7eca096718) ===
+Old criterion: Given I am browsing payment methods And the payment methods are already sorted by code When I switch the way payment methods are sorted to descending by code Then I should see 3 payment methods in the list And the first payment method on the list should have code "PAYPAL"
+New criterion: Given I am browsing payment methods And the payment methods are already sorted by code When I switch the way payment methods are sorted to descending by code Then I should see 3 payment methods in the list And the first payment method on the list should have code "paypal"
+
+Choose one: Unchanged, Wording, Behaviour or New.
+Rule: if the inputs and expected result are the same, it is Wording.
+If the action or expected result is different, it is Behaviour.
+If there is no old criterion, it is New.
+Answer with the word and one short reason.
